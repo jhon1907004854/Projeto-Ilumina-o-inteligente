@@ -1,4 +1,4 @@
-#Projeto Ilumina-o Inteligente#
+Projeto Ilumina-o Inteligente
 1. Sobre o projeto
 
 O Projeto Ilumina-o Inteligente consiste no desenvolvimento de uma solução de iluminação inteligente que integra hardware e software. O projeto utiliza um programa desenvolvido para Arduino, uma aplicação em Python e uma página web em HTML, com o objetivo de integrar os componentes envolvidos no funcionamento do sistema.
